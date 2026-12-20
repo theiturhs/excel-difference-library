@@ -1,3 +1,4 @@
+
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
@@ -10,6 +11,25 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 
+authors = [
+    { name = "Shruti Shrivastava" }
+]
+
+keywords = [
+    "excel",
+    "comparison",
+    "diff",
+    "spreadsheet",
+    "openpyxl"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent"
+]
+
 dependencies = [
     "openpyxl>=3.1.0"
 ]
@@ -17,8 +37,14 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0",
-    "build>=1.2"
+    "build>=1.2",
+    "twine>=5.0"
 ]
+
+[project.urls]
+Homepage = "https://github.com/theiturhs/excel-difference-library"
+Repository = "https://github.com/theiturhs/excel-difference-library"
+Issues = "https://github.com/theiturhs/excel-difference-library/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
